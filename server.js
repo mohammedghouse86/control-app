@@ -4,9 +4,9 @@ const crypto = require('crypto');
 const express = require('express');
 
 const ACCOUNTS = {
-  alice: { password: 'Alice-Test-2026', role: 'user', name: 'Alice Example' },
-  bob: { password: 'Bob-Test-2026', role: 'user', name: 'Bob Sample' },
-  admin: { password: 'Admin-Test-2026', role: 'admin', name: 'Admin Demo' },
+  alice: { password: 'password', role: 'user', name: 'Alice Example' },
+  bob: { password: 'password', role: 'user', name: 'Bob Sample' },
+  admin: { password: 'password', role: 'admin', name: 'Admin Demo' },
 };
 
 const PREFERENCES = { login_region: 'eu-central', login_domain: 'default' };

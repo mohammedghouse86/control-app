@@ -7,7 +7,7 @@ const { spawn } = require('child_process');
 const path = require('path');
 
 const FOREIGN = 'https://attacker.example';
-const USERS = { alice: 'Alice-Test-2026', bob: 'Bob-Test-2026', admin: 'Admin-Test-2026' };
+const USERS = { alice: 'password', bob: 'password', admin: 'password' };
 
 let base = process.argv[2];
 let failures = 0;

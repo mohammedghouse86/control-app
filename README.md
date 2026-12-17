@@ -18,9 +18,9 @@ Then open http://localhost:3000. Set `PORT` to use another port.
 
 | Username | Password          | Role  | Sign in at                |
 | -------- | ----------------- | ----- | ------------------------- |
-| `alice`  | `Alice-Test-2026` | user  | `/login`                  |
-| `bob`    | `Bob-Test-2026`   | user  | `/login`                  |
-| `admin`  | `Admin-Test-2026` | admin | `/admin/login` or `/login` |
+| `alice`  | `password` | user  | `/login`                  |
+| `bob`    | `password`   | user  | `/login`                  |
+| `admin`  | `password` | admin | `/admin/login` or `/login` |
 
 ## Reset the data
 
